@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaLearn - Premium Academic Prep & Research Platform</title>
+  <meta name="description" content="A high-end, minimalist university preparation and advanced research platform designed for academic excellence.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- App Wrapper -->
+  <div class="app-container">
+    
+    <!-- Cinematic Lighting Glowing Backdrops -->
+    <div class="cinematic-glow-1"></div>
+    <div class="cinematic-glow-2"></div>
+
+    <!-- Mobile Top Navigation Header -->
+    <header class="mobile-top-bar" id="mobile-top-bar">
+      <div class="logo-container" style="margin-bottom: 0;">
+        <div class="logo-icon">N</div>
+        <span class="logo-text">NovaLearn<span class="logo-dot">.</span></span>
+      </div>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </button>
+    </header>
+
+    <!-- Sidebar Navigation Drawer -->
+    <aside class="sidebar" id="sidebar">
+      <div>
+        <div class="logo-container" style="margin-bottom: 2rem;">
+          <div class="logo-icon">N</div>
+          <span class="logo-text">NovaLearn<span class="logo-dot">.</span></span>
+        </div>
+
+        <!-- Academic Level Selector -->
+        <div style="margin-bottom: 2rem;">
+          <label for="global-grade-select" style="display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 0.5rem; letter-spacing: 0.5px;">Academic Level</label>
+          <select id="global-grade-select" style="width: 100%; padding: 0.6rem 0.85rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); background-color: #fcfaff; font-family: var(--font-heading); font-weight: 600; font-size: 0.85rem; color: var(--text-primary); outline: none; cursor: pointer; transition: var(--transition-smooth);">
+            <option value="middle">Middle School</option>
+            <option value="high" selected>High School / AP</option>
+            <option value="university">University (UG)</option>
+            <option value="olympiad">Elite Olympiad</option>
+          </select>
+        </div>
+
+        <nav role="navigation">
+          <ul class="nav-menu">
+            <li class="nav-item active" data-target="dashboard">
+              <a href="#dashboard" id="nav-dashboard">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="3" width="7" height="9" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="5" rx="1"></rect>
+                  <rect x="14" y="12" width="7" height="9" rx="1"></rect>
+                  <rect x="3" y="16" width="7" height="5" rx="1"></rect>
+                </svg>
+                Dashboard
+              </a>
+            </li>
+            <li class="nav-item" data-target="library">
+              <a href="#library" id="nav-library">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path>
+                  <path d="M6 6h10M6 10h10M6 14h10"></path>
+                </svg>
+                Knowledge Library
+              </a>
+            </li>
+            <li class="nav-item" data-target="research">
+              <a href="#research" id="nav-research">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                Research Hub
+              </a>
+            </li>
+            <li class="nav-item" data-target="practice">
+              <a href="#practice" id="nav-practice">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="8" r="7"></circle>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                </svg>
+                Practice Arena
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="sidebar-profile">
+        <div class="profile-avatar">EA</div>
+        <div class="profile-info">
+          <span class="profile-name">Ethan Avery</span>
+          <span class="profile-role">Stanford Candidate '27</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Container -->
+    <main class="main-content" id="main-content">
+      
+      <!-- ==========================================
+           1. DASHBOARD VIEW
+           ========================================== -->
+      <section class="view-section active" id="dashboard-view">
+        <div class="view-header">
+          <div class="view-title-container">
+            <h1>Academic Dashboard</h1>
+            <p class="view-subtitle">Monitor targets, track olympiad benchmarks, and model your admissions profile.</p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-outline" id="btn-export-profile">Export Portfolio</button>
+            <button class="btn btn-primary" id="btn-add-subject">New Course</button>
+          </div>
+        </div>
+
+        <!-- Dashboard Metrics Summary Row -->
+        <div class="dashboard-metrics-row">
+          <div class="metric-card">
+            <div class="metric-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+            <div class="metric-info">
+              <span class="metric-value">6</span>
+              <span class="metric-label">Active Disciplines</span>
+            </div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+              </svg>
+            </div>
+            <div class="metric-info">
+              <span class="metric-value">3</span>
+              <span class="metric-label">Research Papers</span>
+            </div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <div class="metric-info">
+              <span class="metric-value">National</span>
+              <span class="metric-label">Olympiad Tier</span>
+            </div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div class="metric-info">
+              <span class="metric-value">42.5 hrs</span>
+              <span class="metric-label">Weekly Rigor</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dashboard Layout Grid -->
+        <div class="dashboard-grid">
+          
+          <!-- GPA Goal & Academic Simulator Widget (8 cols) -->
+          <article class="card-widget col-8" id="gpa-goal-widget">
+            <div class="widget-header">
+              <h2 class="widget-title">GPA Goal & Profile Rigor Simulator</h2>
+              <span class="widget-action-link" style="cursor: default;">Interactive Modeling</span>
+            </div>
+            <div class="gpa-tracker-container">
+              <!-- SVG Radial Dial for GPA -->
+              <div class="gpa-dial-wrapper">
+                <svg class="gpa-dial-svg" viewBox="0 0 160 160">
+                  <defs>
+                    <linearGradient id="purple-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#7c3aed" />
+                      <stop offset="100%" stop-color="#6366f1" />
+                    </linearGradient>
+                  </defs>
+                  <!-- Background Dial Track -->
+                  <circle class="gpa-dial-bg" cx="80" cy="80" r="70" />
+                  <!-- Active Dial Track -->
+                  <circle class="gpa-dial-progress" id="gpa-dial-progress" cx="80" cy="80" r="70" />
+                </svg>
+                <div class="gpa-text-overlay">
+                  <span class="gpa-number" id="gpa-display">3.92</span>
+                  <span class="gpa-label">Current GPA</span>
+                </div>
+              </div>
+
+              <!-- Simulator Sliders -->
+              <div class="gpa-inputs">
+                <div class="input-group">
+                  <div class="input-label-container">
+                    <label class="input-label" for="slider-current-gpa">Current Weighted GPA</label>
+                    <span class="input-val-badge" id="val-current-gpa">3.92</span>
+                  </div>
+                  <input type="range" class="slider" id="slider-current-gpa" min="3.00" max="4.50" step="0.01" value="3.92">
+                </div>
+
+                <div class="input-group">
+                  <div class="input-label-container">
+                    <label class="input-label" for="slider-target-gpa">Target University Goal GPA</label>
+                    <span class="input-val-badge" id="val-target-gpa">4.25</span>
+                  </div>
+                  <input type="range" class="slider" id="slider-target-gpa" min="3.50" max="4.50" step="0.01" value="4.25">
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Olympiad Progress Checklist Widget (4 cols) -->
+          <article class="card-widget col-4" id="olympiad-widget">
+            <div class="widget-header">
+              <h2 class="widget-title">Olympiad Milestones</h2>
+              <a href="#practice" class="widget-action-link" id="link-to-olympiad">View Prep</a>
+            </div>
+            <div class="olympiad-list">
+              <div class="olympiad-item">
+                <div class="olympiad-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path>
+                    <line x1="4" y1="22" x2="4" y2="15"></line>
+                  </svg>
+                </div>
+                <div class="olympiad-info">
+                  <div class="olympiad-name">USAMO Qualification</div>
+                  <div class="olympiad-meta">
+                    <span>Target: Top 250</span>
+                    <span class="olympiad-status status-active">Active</span>
+                  </div>
+                </div>
+              </div>
+              <div class="olympiad-item">
+                <div class="olympiad-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m-13.88-5c4.37-6.03 6.02-9.42 8.03-17.72"></path>
+                  </svg>
+                </div>
+                <div class="olympiad-info">
+                  <div class="olympiad-name">USAPhO Semifinals</div>
+                  <div class="olympiad-meta">
+                    <span>March 12, 2027</span>
+                    <span class="olympiad-status status-upcoming">Upcoming</span>
+                  </div>
+                </div>
+              </div>
+              <div class="olympiad-item">
+                <div class="olympiad-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 16 12 12 8 16"></polyline>
+                    <polyline points="12 12 12 21"></polyline>
+                    <path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"></path>
+                    <polyline points="16 16 12 12 8 16"></polyline>
+                  </svg>
+                </div>
+                <div class="olympiad-info">
+                  <div class="olympiad-name">USACO Gold Division</div>
+                  <div class="olympiad-meta">
+                    <span>Cleared Dec 2026</span>
+                    <span class="olympiad-status status-completed">Completed</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- University Target Tracker (6 cols) -->
+          <article class="card-widget col-6" id="uni-target-widget">
+            <div class="widget-header">
+              <h2 class="widget-title">Target University Benchmarks</h2>
+              <span class="widget-action-link" style="cursor: default;">Probability Index</span>
+            </div>
+            <div class="uni-list">
+              <div class="uni-item">
+                <div class="uni-details">
+                  <span class="uni-name">Stanford University (Computer Science)</span>
+                  <span class="uni-chance" id="uni-chance-stanford">Ready (86%)</span>
+                </div>
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill" id="uni-progress-stanford" style="width: 86%;"></div>
+                </div>
+              </div>
+              <div class="uni-item">
+                <div class="uni-details">
+                  <span class="uni-name">MIT (Physics / Mathematics)</span>
+                  <span class="uni-chance" id="uni-chance-mit">Competitive (74%)</span>
+                </div>
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill" id="uni-progress-mit" style="width: 74%;"></div>
+                </div>
+              </div>
+              <div class="uni-item">
+                <div class="uni-details">
+                  <span class="uni-name">Harvard University (Applied Math)</span>
+                  <span class="uni-chance" id="uni-chance-harvard">Competitive (79%)</span>
+                </div>
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill" id="uni-progress-harvard" style="width: 79%;"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Academic Research Timeline Log (6 cols) -->
+          <article class="card-widget col-6" id="research-log-widget">
+            <div class="widget-header">
+              <h2 class="widget-title">Academic Research Log</h2>
+              <a href="#research" class="widget-action-link" id="link-to-research">Open Research</a>
+            </div>
+            <div class="research-timeline">
+              <div class="timeline-event">
+                <div class="timeline-dot"></div>
+                <span class="timeline-time">June 20, 2026</span>
+                <span class="timeline-title">Quantum Walk Simulations</span>
+                <p class="timeline-desc">Programmed a 2D quantum random walk model in Python. Submitted paper abstract to Intel ISEF regional selection.</p>
+              </div>
+              <div class="timeline-event">
+                <div class="timeline-dot"></div>
+                <span class="timeline-time">May 15, 2026</span>
+                <span class="timeline-title">Submitted Review to arXiv</span>
+                <p class="timeline-desc">Co-authored a survey paper titled "Transformers in Genome Sequencing Analysis: A Comparative Study".</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ==========================================
+           2. COMPLETE KNOWLEDGE LIBRARY VIEW
+           ========================================== -->
+      <section class="view-section" id="library-view">
+        <div class="view-header">
+          <div class="view-title-container">
+            <h1>Complete Knowledge Library</h1>
+            <p class="view-subtitle">High-fidelity courses covering core undergraduate and advanced research specialties.</p>
+          </div>
+        </div>
+
+        <!-- Filter and Search Library Bar -->
+        <div class="library-filter-bar">
+          <div class="filter-tabs">
+            <button class="filter-tab active" data-filter="all">All Specialties</button>
+            <button class="filter-tab" data-filter="physics">Quantum & Space Physics</button>
+            <button class="filter-tab" data-filter="ai">Advanced AI & CS</button>
+            <button class="filter-tab" data-filter="math">Higher Mathematics</button>
+            <button class="filter-tab" data-filter="chemistry">Theoretical Chemistry</button>
+            <button class="filter-tab" data-filter="biology">Molecular Biology</button>
+          </div>
+          <div class="library-search">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input type="text" id="subject-search-input" placeholder="Search subjects or formulas...">
+          </div>
+        </div>
+
+        <!-- Subjects Grid (Dynamic & Modular Cards) -->
+        <div class="subjects-grid" id="subjects-grid">
+          <!-- Dynamic cards are injected here by app.js -->
+        </div>
+      </section>
+
+      <!-- ==========================================
+           3. RESEARCH HUB VIEW
+           ========================================== -->
+      <section class="view-section" id="research-view">
+        <div class="view-header">
+          <div class="view-title-container">
+            <h1>Research Hub</h1>
+            <p class="view-subtitle">Access active student-authored preprints, submission trackers, and academic mentorship tools.</p>
+          </div>
+        </div>
+
+        <p class="panel-description">
+          Collaborate with university laboratories, explore open-access preprints, and format LaTeX research reports. Track reviewer comments and upload draft manuscripts.
+        </p>
+
+        <!-- Filter and Search Research Bar -->
+        <div class="library-filter-bar" style="margin-top: 1.5rem;">
+          <div class="filter-tabs" id="research-filter-tabs">
+            <button class="filter-tab active" data-filter="all">All Preprints</button>
+            <button class="filter-tab" data-filter="physics">Physics & Space</button>
+            <button class="filter-tab" data-filter="math">Math & Cryptography</button>
+            <button class="filter-tab" data-filter="cs">Computer Science & AI</button>
+            <button class="filter-tab" data-filter="bio-chem">Biology & Chemistry</button>
+          </div>
+          <div class="library-search">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width: 16px; height: 16px; position: absolute; left: 0.8rem; top: 50%; transform: translateY(-50%); color: var(--text-tertiary);">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input type="text" id="research-search-input" placeholder="Search preprints or authors...">
+          </div>
+        </div>
+
+        <div class="research-papers-grid" id="research-papers-grid">
+          <!-- Dynamic preprints are injected here by app.js -->
+        </div>
+      </section>
+
+      <!-- ==========================================
+           4. PRACTICE ARENA VIEW
+           ========================================== -->
+      <section class="view-section" id="practice-view">
+        <div class="view-header">
+          <div class="view-title-container">
+            <h1 id="practice-arena-title">Practice Arena</h1>
+            <p class="view-subtitle">Interactive test preparation, subject-specific diagnostics, and rigorous quiz evaluations.</p>
+          </div>
+        </div>
+
+        <!-- Practice Stats Summary Bar -->
+        <div class="dashboard-metrics-row" style="margin-bottom: 2rem;">
+          <div class="metric-card" style="padding: 1.25rem;">
+            <div class="metric-icon-box" style="width: 40px; height: 40px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <div class="metric-info">
+              <span class="metric-value" id="stats-total-solved">0</span>
+              <span class="metric-label">Total Solved</span>
+            </div>
+          </div>
+          <div class="metric-card" style="padding: 1.25rem;">
+            <div class="metric-icon-box" style="width: 40px; height: 40px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <div class="metric-info">
+              <span class="metric-value" id="stats-streak">0 days</span>
+              <span class="metric-label">Active Streak</span>
+            </div>
+          </div>
+          <div class="metric-card" style="padding: 1.25rem;">
+            <div class="metric-icon-box" style="width: 40px; height: 40px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            </div>
+            <div class="metric-info">
+              <span class="metric-value" id="stats-accuracy">0%</span>
+              <span class="metric-label">Accuracy Rate</span>
+            </div>
+          </div>
+          <div class="metric-card" style="padding: 1.25rem;">
+            <div class="metric-icon-box" style="width: 40px; height: 40px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <div class="metric-info">
+              <span class="metric-value" id="stats-xp">0 XP</span>
+              <span class="metric-label">Practice XP</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1. QUIZ SELECTION HUB -->
+        <div id="quiz-selection-hub">
+          <div class="panel-description" style="margin-bottom: 2rem;">
+            Select a core subject module below to launch a customized 5-question test. Quizzes are auto-scaled to your active Academic Level: <strong id="active-level-indicator" style="color: var(--purple-accent);">High School / AP</strong>.
+          </div>
+
+          <div class="subjects-grid" id="practice-subjects-grid">
+            <!-- Dynamic Category Cards injected by app.js depending on active Grade Level -->
+          </div>
+        </div>
+
+        <!-- 2. ACTIVE QUIZ PLAYGROUND -->
+        <div id="active-quiz-playground" style="display: none; background-color: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 2.5rem; box-shadow: var(--shadow-md);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+            <span class="subject-domain-tag" id="active-quiz-category" style="background-color: var(--purple-light); color: var(--purple-accent); padding: 0.25rem 0.75rem; border-radius: 12px; font-weight: 700; font-size: 0.75rem; letter-spacing: 0.5px;">MATHEMATICS</span>
+            <div style="display: flex; align-items: center; gap: 1rem;">
+              <span id="active-quiz-timer" style="font-family: var(--font-heading); font-weight: 600; font-size: 0.9rem; color: var(--text-secondary); background: #fcfaff; border: 1px solid var(--border-color); padding: 0.25rem 0.75rem; border-radius: 6px;">Time: 00:00</span>
+              <button class="btn btn-outline" id="btn-quit-quiz" style="padding: 0.35rem 0.75rem; font-size: 0.8rem; border-radius: 6px;">Quit Session</button>
+            </div>
+          </div>
+
+          <!-- Progress Bar -->
+          <div style="margin-bottom: 2rem;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 0.5rem;">
+              <span id="quiz-question-counter">Question 1 of 5</span>
+              <span id="quiz-percent-completed">20% Complete</span>
+            </div>
+            <div class="progress-bar-container" style="height: 8px;">
+              <div class="progress-bar-fill" id="quiz-progress-bar" style="width: 20%;"></div>
+            </div>
+          </div>
+
+          <!-- Question Body -->
+          <div style="margin-bottom: 2rem;">
+            <p id="quiz-question-statement" style="font-size: 1.05rem; font-weight: 600; color: var(--text-primary); line-height: 1.5;">
+              Question Statement goes here...
+            </p>
+          </div>
+
+          <!-- Options -->
+          <div id="quiz-options-container" style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem;">
+            <!-- Option card elements injected dynamically -->
+          </div>
+
+          <!-- Feedback alert panel -->
+          <div id="quiz-feedback-panel" style="display: none; padding: 1.25rem; border-radius: var(--radius-sm); font-size: 0.9rem; font-weight: 600; margin-bottom: 2rem;">
+            Feedback text...
+          </div>
+
+          <!-- Solution explanation section (revealed on submit) -->
+          <div id="quiz-explanation-panel" style="display: none; margin-bottom: 2.5rem; background-color: #f8fafc; border: 1px solid #e2e8f0; padding: 1.5rem; border-radius: var(--radius-sm);">
+            <h4 style="font-family: var(--font-heading); font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.5px;">Syllabus Explanation & Proof</h4>
+            <p id="quiz-explanation-text" style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
+              Explanation text...
+            </p>
+          </div>
+
+          <!-- Action buttons -->
+          <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+            <button class="btn btn-primary" id="btn-quiz-submit">Submit Answer</button>
+            <button class="btn btn-primary" id="btn-quiz-next" style="display: none;">Next Question &rarr;</button>
+          </div>
+        </div>
+
+        <!-- 3. QUIZ SUMMARY RESULT DISPLAY -->
+        <div id="quiz-result-summary" style="display: none; background-color: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 3rem; text-align: center; box-shadow: var(--shadow-md); max-width: 600px; margin: 0 auto;">
+          <div style="width: 80px; height: 80px; border-radius: 50%; background-color: var(--purple-light); display: inline-flex; align-items: center; justify-content: center; color: var(--purple-accent); margin-bottom: 1.5rem;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width: 40px; height: 40px;"><circle cx="12" cy="12" r="10"></circle><polyline points="8 12 11 15 16 10"></polyline></svg>
+          </div>
+          <h2 style="font-family: var(--font-heading); font-weight: 800; font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem;">Session Completed!</h2>
+          <p class="view-subtitle" id="quiz-result-score-line" style="margin-bottom: 2rem;">You answered 4 out of 5 questions correctly.</p>
+
+          <!-- Score Metrics Row -->
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 1.5rem 0; margin-bottom: 2.5rem;">
+            <div>
+              <div style="font-family: var(--font-heading); font-weight: 700; font-size: 1.4rem; color: var(--purple-accent);" id="quiz-result-accuracy">80%</div>
+              <div style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 2px;">Accuracy</div>
+            </div>
+            <div>
+              <div style="font-family: var(--font-heading); font-weight: 700; font-size: 1.4rem; color: var(--accent-green);" id="quiz-result-points">+75 XP</div>
+              <div style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 2px;">XP Gained</div>
+            </div>
+            <div>
+              <div style="font-family: var(--font-heading); font-weight: 700; font-size: 1.4rem; color: var(--accent-orange);" id="quiz-result-rigor">+2.5h</div>
+              <div style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 2px;">Rigor Hours</div>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" id="btn-quiz-finish-return" style="width: 100%;">Return to Practice Hub</button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ==========================================
+         DRAWER / DETAIL SLIDE-OUT PANEL
+         ========================================== -->
+    <div class="detail-drawer-overlay" id="detail-drawer-overlay"></div>
+    <div class="detail-drawer" id="detail-drawer">
+      <div class="drawer-header">
+        <div class="drawer-title-area">
+          <span class="subject-domain-tag drawer-domain-tag" id="drawer-domain">PHYSICS</span>
+          <h2 class="drawer-title" id="drawer-title">Quantum Physics</h2>
+        </div>
+        <button class="drawer-close-btn" id="drawer-close-btn" aria-label="Close drawer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        
+        <!-- Description Section -->
+        <div>
+          <h3 class="drawer-section-title">Overview</h3>
+          <p id="drawer-description" class="panel-description" style="margin-bottom: 0;">
+            A rigorous exploration of mathematical formulations behind quantum mechanics, covering Schrodinger's equation, state vectors, and operators.
+          </p>
+        </div>
+
+        <!-- Syllabus / Sub-modules Section -->
+        <div>
+          <h3 class="drawer-section-title">Study Modules</h3>
+          <div class="drawer-syllabus-list" id="drawer-syllabus">
+            <!-- Dynamic syllabus injected by JS -->
+          </div>
+        </div>
+
+        <!-- Research Papers Links Section -->
+        <div>
+          <h3 class="drawer-section-title">Related Research Papers</h3>
+          <div class="drawer-papers-list" id="drawer-papers">
+            <!-- Dynamic papers list injected by JS -->
+          </div>
+        </div>
+
+        <!-- Action buttons inside drawer -->
+        <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1rem;">
+          <div style="display: flex; gap: 1rem;">
+            <button class="btn btn-primary" style="flex-grow: 1;" id="drawer-start-btn">Launch Courseware</button>
+            <button class="btn btn-outline" id="drawer-syllabus-btn">Download Syllabus</button>
+          </div>
+          <button class="btn btn-outline" style="border-color: var(--primary); color: var(--primary); font-weight: 600;" id="drawer-practice-btn">Solve Practice Problem</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ==========================================
+         INTERACTIVE PROBLEM SOLVER MODAL
+         ========================================== -->
+    <div class="detail-drawer-overlay" id="solver-modal-overlay"></div>
+    <div class="detail-drawer" id="solver-modal">
+      <div class="drawer-header">
+        <div class="drawer-title-area">
+          <span class="subject-domain-tag drawer-domain-tag" id="solver-category">MATHEMATICS</span>
+          <h2 class="drawer-title" id="solver-title">Problem Solver</h2>
+        </div>
+        <button class="drawer-close-btn" id="solver-close-btn" aria-label="Close solver">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <!-- Problem Statement -->
+        <div>
+          <h3 class="drawer-section-title">Problem Statement</h3>
+          <p id="solver-statement" class="panel-description" style="color: var(--text-primary); font-weight: 500; font-size: 0.95rem;">
+            Loading problem statement...
+          </p>
+        </div>
+
+        <!-- Options Container -->
+        <div>
+          <h3 class="drawer-section-title">Select Answer</h3>
+          <div id="solver-options" style="display: flex; flex-direction: column; gap: 1rem;">
+            <!-- Options dynamically injected here -->
+          </div>
+        </div>
+
+        <!-- Feedback Alert -->
+        <div id="solver-feedback" style="display: none; padding: 1.25rem; border-radius: var(--radius-sm); font-size: 0.9rem; font-weight: 600;">
+          Feedback goes here...
+        </div>
+
+        <!-- Solution Details (Hidden initially) -->
+        <div id="solver-solution-box" style="display: none;">
+          <h3 class="drawer-section-title" style="color: var(--accent-green); margin-top: 0.5rem;">Proof & Explanation</h3>
+          <div id="solver-solution-text" class="panel-description" style="background-color: #f6fbf8; border: 1px solid #e1f2e8; padding: 1.25rem; border-radius: var(--radius-sm); font-size: 0.85rem; line-height: 1.5; color: #1e4620;">
+            Explanation goes here...
+          </div>
+        </div>
+
+        <!-- Action buttons inside solver -->
+        <div style="display: flex; gap: 1rem; margin-top: auto;">
+          <button class="btn btn-primary" style="flex-grow: 1;" id="solver-submit-btn">Submit Answer</button>
+          <button class="btn btn-outline" style="display: none;" id="solver-next-btn">Close Solver</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================
+         COURSE CREATOR MODAL
+         ========================================== -->
+    <div class="detail-drawer-overlay" id="creator-modal-overlay"></div>
+    <div class="detail-drawer" id="creator-modal">
+      <div class="drawer-header">
+        <div class="drawer-title-area">
+          <span class="subject-domain-tag drawer-domain-tag">SYSTEM TOOLS</span>
+          <h2 class="drawer-title">Add Custom Course</h2>
+        </div>
+        <button class="drawer-close-btn" id="creator-close-btn" aria-label="Close creator">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body" style="gap: 1.5rem;">
+        <div class="input-group">
+          <label class="input-label" for="creator-title">Course Title</label>
+          <input type="text" id="creator-title" placeholder="e.g. Advanced Calculus, Neural Networks" style="width: 100%; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); outline: none;">
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div class="input-group">
+            <label class="input-label" for="creator-domain">Domain Specialty</label>
+            <select id="creator-domain" style="width: 100%; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); outline: none;">
+              <option value="math">Mathematics</option>
+              <option value="physics">Quantum & Space Physics</option>
+              <option value="ai">Advanced AI & CS</option>
+              <option value="chemistry">Theoretical Chemistry</option>
+              <option value="biology">Molecular Biology</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label class="input-label" for="creator-grade">Target Academic Level</label>
+            <select id="creator-grade" style="width: 100%; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); outline: none;">
+              <option value="middle">Middle School</option>
+              <option value="high">High School / AP</option>
+              <option value="university">University (UG)</option>
+              <option value="olympiad">Elite Olympiad</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label" for="creator-desc">Short Description</label>
+          <textarea id="creator-desc" rows="3" placeholder="Enter course description..." style="width: 100%; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); outline: none; font-family: var(--font-body); resize: none;"></textarea>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label" for="creator-syllabus">Syllabus Modules (one per line)</label>
+          <textarea id="creator-syllabus" rows="4" placeholder="Module 1: Intro&#10;Module 2: Advanced Topics..." style="width: 100%; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); outline: none; font-family: var(--font-body); resize: none;"></textarea>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label" for="creator-instructor">Instructor Name</label>
+          <input type="text" id="creator-instructor" placeholder="e.g. Prof. Jean Dupont" style="width: 100%; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); outline: none;">
+        </div>
+
+        <button class="btn btn-primary" id="creator-submit-btn" style="width: 100%; margin-top: 1rem;">Publish Course to Catalog</button>
+      </div>
+    </div>
+
+    <!-- ==========================================
+         COURSEWARE LAUNCHER MODAL
+         ========================================== -->
+    <div class="detail-drawer-overlay" id="launcher-modal-overlay"></div>
+    <div class="detail-drawer" id="launcher-modal">
+      <div class="drawer-header">
+        <div class="drawer-title-area">
+          <span class="subject-domain-tag drawer-domain-tag" id="launcher-category">COURSEWARE ACTIVE</span>
+          <h2 class="drawer-title" id="launcher-title">Course Study Window</h2>
+        </div>
+        <button class="drawer-close-btn" id="launcher-close-btn" aria-label="Close launcher">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <h3 id="launcher-course-title" style="font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem;">Quantum Walk Simulations</h3>
+        <p class="view-subtitle" style="margin-bottom: 1.5rem;">Academic course curriculum, dynamic lecture readings, and slide guides.</p>
+        
+        <!-- Syllabus Module Selector Tabs -->
+        <div class="reading-tabs-container" id="reading-tabs-container" style="display: flex; gap: 0.5rem; margin-bottom: 1.25rem; overflow-x: auto; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border-color);"></div>
+
+        <div style="background-color: #fcfaff; border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 1.75rem; margin-bottom: 2rem; min-height: 250px;">
+          <h4 id="reading-module-title" style="font-size: 1.05rem; font-weight: 700; color: var(--purple-accent); margin-bottom: 1rem;">Select a Module</h4>
+          <div id="launcher-reading-text" style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.7;">
+            Select a syllabus module above to begin reading standard notes, proofs, and references.
+          </div>
+        </div>
+
+        <div style="background-color: #fffbeb; border: 1px solid #fde68a; border-radius: var(--radius-sm); padding: 1rem; margin-bottom: 2rem; font-size: 0.8rem; color: #78350f; font-weight: 500;">
+          💡 Study Session Active: Your dashboard "Weekly Rigor" time is accumulating automatically as you read through courseware documents.
+        </div>
+
+        <button class="btn btn-primary" id="launcher-complete-btn" style="width: 100%; margin-top: auto;">Complete Study Session</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Toast Notifications Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

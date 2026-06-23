@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "NovaLearn",
+  "version": "1.0.0",
+  "description": "High-end university preparation and research dashboard.",
+  "icons": {
+    "128": "icon.png"
+  },
+  "action": {
+    "default_icon": "icon.png",
+    "default_title": "Open NovaLearn Dashboard"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "tabs"
+  ]
+}
